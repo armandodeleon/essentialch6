@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EssentialCh6/1.0.0": {
+        "runtime": {
+          "EssentialCh6.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EssentialCh6/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

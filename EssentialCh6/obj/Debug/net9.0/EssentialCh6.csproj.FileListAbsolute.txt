@@ -1,0 +1,14 @@
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\bin\Debug\net9.0\EssentialCh6.exe
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\bin\Debug\net9.0\EssentialCh6.deps.json
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\bin\Debug\net9.0\EssentialCh6.runtimeconfig.json
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\bin\Debug\net9.0\EssentialCh6.dll
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\bin\Debug\net9.0\EssentialCh6.pdb
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.AssemblyInfoInputs.cache
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.AssemblyInfo.cs
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.csproj.CoreCompileInputs.cache
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.dll
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\refint\EssentialCh6.dll
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.pdb
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.genruntimeconfig.cache
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\ref\EssentialCh6.dll
