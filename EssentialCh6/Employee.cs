@@ -8,7 +8,7 @@ public class Employee()
 {
     public string FirstName { get; set; }
     public string LastName { get; set; }
-    public decimal Salary { get; } = 1000;
+    public decimal Salary { get; set; } = 1000;
     public string? Title { get; set; }
     public Employee? Manager { get; set; }
     
@@ -25,7 +25,6 @@ public class Employee()
         LastName = lastName;
         Title = title;
         Manager = manager;
-        Salary = salary;
         allEmployees.Add(this);
     }
 

@@ -12,3 +12,4 @@ C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\refint
 C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.pdb
 C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.genruntimeconfig.cache
 C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\ref\EssentialCh6.dll
+C:\Users\adeleon\RiderProjects\EssentialCh6\EssentialCh6\obj\Debug\net9.0\EssentialCh6.sourcelink.json
